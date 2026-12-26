@@ -31,4 +31,4 @@ Saving a draft leaves delivery and workflow publication under your control.
 
 Use only one credential per configuration. Workspace permissions, event keys and contact source secrets are separate. For signed requests, sign the exact bytes of the transmitted body. Check [authentication and endpoint requirements](https://www.attunemail.com/docs/api-reference).
 
-Generated from the [public OpenAPI specification](https://www.attunemail.com/openapi.json) using OpenAPI Generator’s `python` target. [SDK index and generator settings](https://github.com/AttuneMailHQ/attunemail-sdks).
+Generated from the [public OpenAPI specification](https://www.attunemail.com/openapi.json) using OpenAPI Generator’s `python` target.
